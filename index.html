@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ảnh Thẻ – Nền Xanh & Trắng</title>
+    <!-- Cách A: dùng trực tiếp endpoint chính (nếu CORS cho phép) -->
+    <!-- <script>window.__NANOBANANA__ = { endpoint: "https://api.nanobanana.ai/generate" };</script> -->
+
+    <!-- Cách B (khuyên dùng): dùng proxy cùng domain để tránh CORS -->
+    <script>window.__NANOBANANA__ = { endpoint: "/api/nanobanana" };</script>
+
+    <!-- Nếu dự án chưa có Tailwind, bật CDN tạm thời: -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "buffer": "https://aistudiocdn.com/buffer@^6.0.3",
+    "jspdf": "https://esm.sh/jspdf@2.5.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
